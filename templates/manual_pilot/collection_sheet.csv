@@ -1,0 +1,1 @@
+﻿record_id,run_id,operating_date,train_code,origin_city,origin_station_id,origin_station_name,destination_city,destination_station_id,destination_station_name,departure,arrival,seat_class,fare_cny,availability,source_id,source_reference,authorization_note,evidence_reference,observed_at,fetched_at,valid_until,collector

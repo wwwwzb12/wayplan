@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": "sample-mock",
+    "name": "导入演示（全部模拟）",
+    "is_simulated": true,
+    "description": "仅用于本地导入测试，车次票价余票均虚构",
+    "reference": "local:synthetic-fixture",
+    "authorization_note": "自主构造的模拟测试数据；不代表已取得真实数据授权",
+    "fetched_at": "2026-10-17T10:00:00+08:00",
+    "valid_until": "2026-10-20T00:00:00+08:00"
+  },
+  "stations": [
+    {
+      "id": "a",
+      "name": "北京南",
+      "city": "北京",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-10-20T00:00:00+08:00"
+    },
+    {
+      "id": "b",
+      "name": "济南西",
+      "city": "济南",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-10-20T00:00:00+08:00"
+    },
+    {
+      "id": "c",
+      "name": "上海虹桥",
+      "city": "上海",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-10-20T00:00:00+08:00"
+    }
+  ],
+  "runs": [
+    {
+      "id": "r1",
+      "train_code": "MOCK-IMPORT-1",
+      "operating_date": "2026-10-18",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-10-20T00:00:00+08:00"
+    }
+  ],
+  "stops": [
+    {
+      "run_id": "r1",
+      "sequence": 0,
+      "station_id": "a",
+      "arrival": null,
+      "departure": "2026-10-18T23:00:00+08:00",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-10-20T00:00:00+08:00"
+    },
+    {
+      "run_id": "r1",
+      "sequence": 1,
+      "station_id": "b",
+      "arrival": "2026-10-19T01:00:00+08:00",
+      "departure": "2026-10-19T01:05:00+08:00",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-10-20T00:00:00+08:00"
+    },
+    {
+      "run_id": "r1",
+      "sequence": 2,
+      "station_id": "c",
+      "arrival": "2026-10-19T03:00:00+08:00",
+      "departure": null,
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-10-20T00:00:00+08:00"
+    }
+  ],
+  "offers": [
+    {
+      "id": "ab",
+      "run_id": "r1",
+      "origin_sequence": 0,
+      "destination_sequence": 1,
+      "seat_class": "二等座",
+      "fare": "10.00",
+      "availability": "AVAILABLE",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-10-20T00:00:00+08:00"
+    },
+    {
+      "id": "bc",
+      "run_id": "r1",
+      "origin_sequence": 1,
+      "destination_sequence": 2,
+      "seat_class": "二等座",
+      "fare": "15.00",
+      "availability": "AVAILABLE",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-10-20T00:00:00+08:00"
+    },
+    {
+      "id": "ac",
+      "run_id": "r1",
+      "origin_sequence": 0,
+      "destination_sequence": 2,
+      "seat_class": "二等座",
+      "fare": "20.00",
+      "availability": "AVAILABLE",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-10-20T00:00:00+08:00"
+    }
+  ],
+  "transfers": []
+}

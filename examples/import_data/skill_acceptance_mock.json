@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": "skill-acceptance-mock",
+    "name": "Skill验收专用：全部模拟数据",
+    "is_simulated": true,
+    "description": "所有车次、票价、库存、日期及换乘时间均为虚构，只用于Skill链路验收，不代表真实有票",
+    "reference": "local:routepilot-skill-synthetic-acceptance",
+    "authorization_note": "自主构造的模拟数据；没有接入或声称取得真实铁路数据授权",
+    "fetched_at": "2026-10-17T10:00:00+08:00",
+    "valid_until": "2026-11-02T00:00:00+08:00"
+  },
+  "stations": [
+    {
+      "id": "CSN",
+      "name": "长沙南",
+      "city": "长沙",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    },
+    {
+      "id": "ZZD",
+      "name": "郑州东",
+      "city": "郑州",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    },
+    {
+      "id": "BJX",
+      "name": "北京西",
+      "city": "北京",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    }
+  ],
+  "runs": [
+    {
+      "id": "cs-zz",
+      "train_code": "MOCK-SKILL-CS-ZZ",
+      "operating_date": "2026-11-01",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    },
+    {
+      "id": "zz-bj",
+      "train_code": "MOCK-SKILL-ZZ-BJ",
+      "operating_date": "2026-11-01",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    },
+    {
+      "id": "direct",
+      "train_code": "MOCK-SKILL-DIRECT",
+      "operating_date": "2026-11-01",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    }
+  ],
+  "stops": [
+    {
+      "run_id": "cs-zz",
+      "sequence": 0,
+      "station_id": "CSN",
+      "arrival": null,
+      "departure": "2026-11-01T08:00:00+08:00",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    },
+    {
+      "run_id": "cs-zz",
+      "sequence": 1,
+      "station_id": "ZZD",
+      "arrival": "2026-11-01T12:00:00+08:00",
+      "departure": null,
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    },
+    {
+      "run_id": "zz-bj",
+      "sequence": 0,
+      "station_id": "ZZD",
+      "arrival": null,
+      "departure": "2026-11-01T12:30:00+08:00",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    },
+    {
+      "run_id": "zz-bj",
+      "sequence": 1,
+      "station_id": "BJX",
+      "arrival": "2026-11-01T15:00:00+08:00",
+      "departure": null,
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    },
+    {
+      "run_id": "direct",
+      "sequence": 0,
+      "station_id": "CSN",
+      "arrival": null,
+      "departure": "2026-11-01T08:00:00+08:00",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    },
+    {
+      "run_id": "direct",
+      "sequence": 1,
+      "station_id": "BJX",
+      "arrival": "2026-11-01T16:30:00+08:00",
+      "departure": null,
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    }
+  ],
+  "offers": [
+    {
+      "id": "ticket-cs-zz",
+      "run_id": "cs-zz",
+      "origin_sequence": 0,
+      "destination_sequence": 1,
+      "seat_class": "二等座",
+      "fare": "180.00",
+      "availability": "AVAILABLE",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    },
+    {
+      "id": "ticket-zz-bj",
+      "run_id": "zz-bj",
+      "origin_sequence": 0,
+      "destination_sequence": 1,
+      "seat_class": "二等座",
+      "fare": "160.00",
+      "availability": "AVAILABLE",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    },
+    {
+      "id": "ticket-direct",
+      "run_id": "direct",
+      "origin_sequence": 0,
+      "destination_sequence": 1,
+      "seat_class": "二等座",
+      "fare": "420.00",
+      "availability": "AVAILABLE",
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    }
+  ],
+  "transfers": [
+    {
+      "from_station_id": "ZZD",
+      "to_station_id": "ZZD",
+      "minimum_minutes": 20,
+      "fetched_at": "2026-10-17T10:00:00+08:00",
+      "valid_until": "2026-11-02T00:00:00+08:00"
+    }
+  ]
+}

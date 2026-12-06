@@ -1,0 +1,11 @@
+{
+  "origin_city": "长沙",
+  "destination_city": "青岛",
+  "departure_date": "2026-10-20",
+  "provider": "juhe",
+  "budget": "500.00",
+  "max_transfers": 2,
+  "preference": "fastest",
+  "allow_live_query": false,
+  "max_api_requests": 1
+}

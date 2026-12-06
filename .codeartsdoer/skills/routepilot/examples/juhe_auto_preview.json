@@ -1,0 +1,13 @@
+{
+  "provider": "juhe-auto",
+  "origin_city": "长沙",
+  "destination_city": "北京",
+  "departure_date": "2026-10-20",
+  "budget": "500.00",
+  "max_transfers": 2,
+  "preference": "fastest",
+  "allow_live_query": false,
+  "max_api_requests": 0,
+  "max_candidates": 4,
+  "show_coverage": true
+}

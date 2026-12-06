@@ -1,0 +1,10 @@
+{
+  "provider": "transfer-demo",
+  "origin_city": "长沙",
+  "destination_city": "北京",
+  "departure_date": "2026-11-01",
+  "budget": "500.00",
+  "max_transfers": 1,
+  "preference": "fastest",
+  "max_api_requests": 0
+}

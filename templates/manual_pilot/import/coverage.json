@@ -1,0 +1,15 @@
+{
+  "cities": [
+    "长沙",
+    "武汉",
+    "郑州",
+    "北京"
+  ],
+  "start_date": "<YYYY-MM-DD>",
+  "end_date": "<YYYY-MM-DD>",
+  "completeness": "PARTIAL",
+  "basis": "人工少量采集，不代表四城或全国的全部运行及区间票价",
+  "reference": "<填写覆盖清单及缺失项索引>",
+  "fetched_at": "<填写带时区采集时间>",
+  "valid_until": "<填写有依据的有效截止>"
+}

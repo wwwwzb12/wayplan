@@ -1,0 +1,2 @@
+id,name,is_simulated,description,reference,authorization_note,fetched_at,valid_until
+sample-mock,导入演示（全部模拟）,True,仅用于本地导入测试，车次票价余票均虚构,local:synthetic-fixture,自主构造的模拟测试数据；不代表已取得真实数据授权,2026-10-17T10:00:00+08:00,2026-10-20T00:00:00+08:00

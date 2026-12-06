@@ -1,0 +1,2 @@
+﻿id,name,is_simulated,description,reference,authorization_note,fetched_at,valid_until
+manual-four-city,人工采集四城试点（待录入核验）,false,尚未录入真实车次；仅针对合法来源人工样本,<填写合法来源及证据索引>,<填写获准使用范围及依据；不填账号密码>,<填写带时区采集时间>,<填写有依据的有效截止>

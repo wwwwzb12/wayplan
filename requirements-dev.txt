@@ -1,0 +1,6 @@
+# Development verification only; runtime remains standard-library-only.
+-r requirements.txt
+ruff>=0.11,<1
+mypy>=1.15,<2
+setuptools>=68
+wheel>=0.45,<1

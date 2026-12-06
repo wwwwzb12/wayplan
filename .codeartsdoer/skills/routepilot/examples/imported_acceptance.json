@@ -1,0 +1,12 @@
+{
+  "origin_city": "长沙",
+  "destination_city": "北京",
+  "departure_date": "2026-11-01",
+  "budget": "500.00",
+  "max_transfers": 2,
+  "preference": "fastest",
+  "provider": "sqlite",
+  "db_path": "reports/phase3-demo.sqlite",
+  "source_id": "skill-acceptance-mock",
+  "as_of": "2026-10-17T12:00:00+08:00"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "origin_city": "长沙",
+  "destination_city": "北京",
+  "departure_date": "2026-11-01",
+  "budget": "500.00",
+  "max_transfers": 2,
+  "preference": "fastest",
+  "provider": "ondemand",
+  "alternative_budget_ceiling": "2000.00",
+  "alternative_max_transfers": 4
+}

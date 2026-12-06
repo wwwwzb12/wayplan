@@ -1,0 +1,11 @@
+{
+  "origin_city": "长沙",
+  "destination_city": "北京",
+  "departure_date": "2026-10-18",
+  "budget": "500.00",
+  "max_transfers": 2,
+  "preference": "fastest",
+  "provider": "sqlite",
+  "db_path": "data/manual_pilot.sqlite",
+  "source_id": "manual-four-city"
+}

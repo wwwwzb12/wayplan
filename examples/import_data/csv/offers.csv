@@ -1,0 +1,4 @@
+id,run_id,origin_sequence,destination_sequence,seat_class,fare,availability,fetched_at,valid_until
+ab,r1,0,1,二等座,10.00,AVAILABLE,2026-10-17T10:00:00+08:00,2026-10-20T00:00:00+08:00
+bc,r1,1,2,二等座,15.00,AVAILABLE,2026-10-17T10:00:00+08:00,2026-10-20T00:00:00+08:00
+ac,r1,0,2,二等座,20.00,AVAILABLE,2026-10-17T10:00:00+08:00,2026-10-20T00:00:00+08:00

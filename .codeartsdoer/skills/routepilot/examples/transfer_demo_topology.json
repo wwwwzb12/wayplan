@@ -1,0 +1,27 @@
+{
+  "network": {
+    "cities": ["长沙", "武汉", "郑州", "北京"],
+    "edges": [
+      ["长沙", "北京"],
+      ["长沙", "武汉"],
+      ["武汉", "北京"],
+      ["长沙", "郑州"],
+      ["郑州", "北京"],
+      ["武汉", "郑州"]
+    ],
+    "start_date": "2000-01-01",
+    "end_date": "2099-12-31",
+    "complete": true,
+    "version": "synthetic-daily-network-v1"
+  },
+  "stations": [
+    {"id": "juhe:CSQ", "name": "长沙", "city": "长沙"},
+    {"id": "juhe:WHN", "name": "武汉", "city": "武汉"},
+    {"id": "juhe:ZZF", "name": "郑州", "city": "郑州"},
+    {"id": "juhe:BJP", "name": "北京", "city": "北京"}
+  ],
+  "transfers": [],
+  "source": "SYNTHETIC完整日循环测试网络；无真实车次；本地离线拓扑文件",
+  "is_simulated": true,
+  "priority": ["武汉", "郑州"]
+}

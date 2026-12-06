@@ -1,0 +1,11 @@
+{
+  "origin_city": "北京",
+  "destination_city": "上海",
+  "departure_date": "2026-11-01",
+  "budget": "300.00",
+  "max_transfers": 2,
+  "earliest_departure": "07:00",
+  "latest_departure": "09:00",
+  "preference": "cheapest",
+  "provider": "mock"
+}
